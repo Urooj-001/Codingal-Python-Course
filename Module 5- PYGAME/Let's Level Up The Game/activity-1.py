@@ -4,7 +4,7 @@ import random
 
 width, height = 500, 400
 movement = 5
-font_size = 72
+font_size = 35
 
 pygame.init()
 
